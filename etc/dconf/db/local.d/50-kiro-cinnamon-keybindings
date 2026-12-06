@@ -4,6 +4,10 @@
 [org/cinnamon/desktop/keybindings]
 custom-list=['custom-kiro-01', 'custom-kiro-02', 'custom-kiro-03', 'custom-kiro-04', 'custom-kiro-05', 'custom-kiro-06', 'custom-kiro-07', 'custom-kiro-08', 'custom-kiro-09', 'custom-kiro-10', 'custom-kiro-11', 'custom-kiro-12', 'custom-kiro-13', 'custom-kiro-14', 'custom-kiro-15', 'custom-kiro-16', 'custom-kiro-17', 'custom-kiro-18', 'custom-kiro-19', 'custom-kiro-20', 'custom-kiro-21', 'custom-kiro-22', 'custom-kiro-23', 'custom-kiro-24', 'custom-kiro-25', 'custom-kiro-26', 'custom-kiro-27', 'custom-kiro-28', 'custom-kiro-29', 'custom-kiro-30', 'custom-kiro-31', 'custom-kiro-32', 'custom-kiro-33', 'custom-kiro-34', 'custom-kiro-35', 'custom-kiro-36', 'custom-kiro-37', 'custom-kiro-38', 'custom-kiro-39', 'custom-kiro-40', 'custom-kiro-41', 'custom-kiro-42', 'custom-kiro-43']
 
+# close window: the desktop's own alt + F4 plus the Kiro super + q / super + shift + q
+[org/cinnamon/desktop/keybindings/wm]
+close=['<Alt>F4', '<Super>q', '<Super><Shift>q']
+
 [org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-01]
 name='Kiro: Terminal'
 command='alacritty'

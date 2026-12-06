@@ -5,12 +5,15 @@ All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates 
 ## 2026.12.06
 
 ### What Changed
+- **super + q and super + shift + q close the window** (as on the Kiro tiling window managers); alt + F4 stays.
 - Initial package: the Kiro keys for Cinnamon (X11 and Wayland). 43 custom shortcuts from the ohmychadwm master set
   where Cinnamon leaves the key free: terminal, file manager, browsers, editors, tweak tools, OBS, pavucontrol,
   wallpaper keys, lock, logout menu, key sheet. Left to Cinnamon: super + e (home folder; the editor keeps
   super + shift + n and super + F2), ctrl + alt + End (shut down; no btop key here) and ctrl + alt + l (lock).
 
 ### Technical Details
+- Close: `org/cinnamon/desktop/keybindings/wm close` = alt + F4, super + q, super + shift + q. ctrl + alt + t opens
+  alacritty through Cinnamon's default terminal, set by kiro-cinnamon. Tested on a Belgian-layout box.
 - Cinnamon custom shortcuts: `custom-list` (names) in `org.cinnamon.desktop.keybindings` plus relocatable
   `custom-keybindings/<name>/` folders with `name`, `command` and `binding` (an array). Shipped as system dconf
   defaults in `/etc/dconf/db/local.d/`; a user's own change wins. IDs `custom-kiro-NN`.

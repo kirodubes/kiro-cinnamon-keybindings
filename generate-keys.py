@@ -67,6 +67,8 @@ def keyfile():
              "# is stored in the user's own dconf and wins over these.",
              "[org/cinnamon/desktop/keybindings]",
              "custom-list=[" + ", ".join(f"'{i}'" for i in ids) + "]", ""]
+    lines += ["# close window: the desktop's own alt + F4 plus the Kiro super + q / super + shift + q",
+              "[org/cinnamon/desktop/keybindings/wm]", "close=['<Alt>F4', '<Super>q', '<Super><Shift>q']", ""]
     for i, (_, label, cmd, bind) in zip(ids, KEYS):
         lines += [f"[{BASE[1:]}{i}]", f"name='Kiro: {label}'", f"command='{cmd}'", f"binding=['{bind}']", ""]
     return "\n".join(lines)
@@ -84,6 +86,11 @@ def sheet():
             if s == sec:
                 out.append(f"  {human(bind):<26}{label}")
         out.append("")
+        if sec == 1:
+            out += ["── 2. Window Management " + "─" * 54,
+                    "  super + q                 close window",
+                    "  super + shift + q         close window",
+                    "  alt + F4                  close window", ""]
     out += ["── 9. Cinnamon's own keys (unchanged) " + "─" * 40,
             "  super                     Cinnamon menu",
             "  super + e                 home folder",
@@ -92,7 +99,7 @@ def sheet():
             "  super + s                 show desklets",
             "  super + space             switch keyboard layout",
             "  super + arrows            tile window",
-            "  ctrl + alt + t            terminal (default terminal)",
+            "  ctrl + alt + t            terminal (alacritty, set by kiro-cinnamon)",
             "  ctrl + alt + l            lock screen",
             "  ctrl + alt + End          shut down",
             "  ctrl + alt + Delete       log out",

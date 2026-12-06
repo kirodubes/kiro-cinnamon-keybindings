@@ -42,6 +42,11 @@
   ctrl + alt + m            Mintstick (ISO writer)
   super + ctrl + shift + a  AI agent (claude)
 
+── 2. Window Management ──────────────────────────────────────────────────────
+  super + q                 close window
+  super + shift + q         close window
+  alt + F4                  close window
+
 ── 6. Multimedia & Hardware ─────────────────────────────────────────────────
   ctrl + alt + u            Pavucontrol
   super + ctrl + a          Pavucontrol
@@ -63,7 +68,7 @@
   super + s                 show desklets
   super + space             switch keyboard layout
   super + arrows            tile window
-  ctrl + alt + t            terminal (default terminal)
+  ctrl + alt + t            terminal (alacritty, set by kiro-cinnamon)
   ctrl + alt + l            lock screen
   ctrl + alt + End          shut down
   ctrl + alt + Delete       log out
