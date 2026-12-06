@@ -1,0 +1,115 @@
+"""Generate the dconf keyfile and both keybindings.txt copies for kiro-cinnamon-keybindings.
+
+Run from the repo root: python3 generate-keys.py
+"""
+import sys
+
+LOCK = "cinnamon-screensaver-command --lock"
+# section, label, command, binding
+KEYS = [
+    (1, "Terminal", "alacritty", "<Super>Return"),
+    (1, "Terminal", "alacritty", "<Super>t"),
+    (1, "Terminal", "alacritty", "<Primary><Alt>Return"),
+    (1, "File manager", "thunar", "<Super><Shift>Return"),
+    (1, "File manager", "thunar", "<Super><Shift>f"),
+    (1, "File manager", "thunar", "<Super>F8"),
+    (1, "Browser (Vivaldi)", "vivaldi-stable", "<Super><Shift>b"),
+    (1, "Editor (VS Code)", "code", "<Super><Shift>n"),
+    (1, "Browser (Vivaldi)", "vivaldi-stable", "<Super>F1"),
+    (1, "Editor (VS Code)", "code", "<Super>F2"),
+    (1, "Spotify", "spotify", "<Super><Shift>m"),
+    (1, "Spotify", "spotify", "<Super>F10"),
+    (1, "Inkscape", "inkscape", "<Super>F3"),
+    (1, "GIMP", "gimp", "<Super>F4"),
+    (1, "Meld", "meld", "<Super>F5"),
+    (1, "VLC", "vlc", "<Super>F6"),
+    (1, "VirtualBox", "virtualbox", "<Super>F7"),
+    (1, "Virt-manager", "virt-manager", "<Super>F9"),
+    (1, "Vivaldi", "vivaldi-stable", "<Primary><Alt>v"),
+    (1, "Firefox", "firefox", "<Primary><Alt>f"),
+    (1, "Brave", "brave --password-store=basic", "<Primary><Alt>b"),
+    (1, "Chromium", "chromium -no-default-browser-check", "<Primary><Alt>c"),
+    (1, "Chromium", "chromium -no-default-browser-check", "<Primary><Alt>g"),
+    (1, "Opera", "opera", "<Primary><Alt>o"),
+    (1, "OBS Studio", "obs", "<Primary><Alt>d"),
+    (1, "Task manager", "xfce4-taskmanager", "<Primary><Shift>Escape"),
+    (1, "ArchLinux Tweak Tool", "archlinux-tweak-tool", "<Primary><Alt>e"),
+    (1, "Alacritty Tweak Tool", "alacritty-tweak-tool", "<Primary><Alt>a"),
+    (1, "Fish Tweak Tool", "fish-tweak-tool", "<Primary><Alt>s"),
+    (1, "Fastfetch Tweak Tool", "fastfetch-tweak-tool", "<Primary><Alt>z"),
+    (1, "Pamac", "pamac-manager", "<Primary><Alt>p"),
+    (1, "Kiro ISO Builder", "kiro-iso-builder", "<Primary><Alt>i"),
+    (1, "Mintstick (ISO writer)", "mintstick -m iso", "<Primary><Alt>m"),
+    (1, "AI agent (claude)", "alacritty -e claude", "<Super><Primary><Shift>a"),
+    (6, "Pavucontrol", "pavucontrol", "<Primary><Alt>u"),
+    (6, "Pavucontrol", "pavucontrol", "<Super><Primary>a"),
+    (6, "Variety next wallpaper", "variety -n", "<Super><Alt>n"),
+    (6, "Variety previous wallpaper", "variety -p", "<Super><Alt>p"),
+    (6, "Variety favorite wallpaper", "variety -f", "<Super><Alt>f"),
+    (8, "Lock screen", LOCK, "<Super><Primary>l"),
+    (8, "Logout menu", "archlinux-logout", "<Super>x"),
+    (8, "Show keybindings", "kiro-keybindings", "<Super><Primary>s"),
+    (8, "Show keybindings", "kiro-keybindings", "<Super>k"),
+]
+BASE = "/org/cinnamon/desktop/keybindings/custom-keybindings/"
+SECTIONS = {1: "1. Applications & Launchers", 6: "6. Multimedia & Hardware", 8: "8. System & Session"}
+
+
+def human(b):
+    out = b.replace("<Super>", "super + ").replace("<Primary>", "ctrl + ").replace("<Alt>", "alt + ")
+    return out.replace("<Shift>", "shift + ")
+
+
+def keyfile():
+    ids = [f"custom-kiro-{i:02d}" for i in range(1, len(KEYS) + 1)]
+    lines = ["# kiro-cinnamon-keybindings: Kiro keys as Cinnamon custom shortcuts (system defaults).",
+             "# Generated from one list with keybindings.txt; a shortcut the user changes in Keyboard settings",
+             "# is stored in the user's own dconf and wins over these.",
+             "[org/cinnamon/desktop/keybindings]",
+             "custom-list=[" + ", ".join(f"'{i}'" for i in ids) + "]", ""]
+    for i, (_, label, cmd, bind) in zip(ids, KEYS):
+        lines += [f"[{BASE[1:]}{i}]", f"name='Kiro: {label}'", f"command='{cmd}'", f"binding=['{bind}']", ""]
+    return "\n".join(lines)
+
+
+def sheet():
+    out = ["#" * 79, "#  KEYBINDINGS — Cinnamon",
+           "#  Source: /etc/dconf/db/local.d/50-kiro-cinnamon-keybindings (kiro-cinnamon-keybindings)",
+           "#  Generated: 2026.12.06",
+           "#  Kiro keys added as Cinnamon custom shortcuts. Cinnamon's own keys are listed at the end.",
+           "#  Changed yours in Keyboard settings? Edit this file to match.", "#" * 79, ""]
+    for sec, title in SECTIONS.items():
+        out.append(f"── {title} " + "─" * (77 - len(title) - 4))
+        for s, label, _, bind in KEYS:
+            if s == sec:
+                out.append(f"  {human(bind):<26}{label}")
+        out.append("")
+    out += ["── 9. Cinnamon's own keys (unchanged) " + "─" * 40,
+            "  super                     Cinnamon menu",
+            "  super + e                 home folder",
+            "  super + d                 show desktop",
+            "  super + l                 Looking Glass",
+            "  super + s                 show desklets",
+            "  super + space             switch keyboard layout",
+            "  super + arrows            tile window",
+            "  ctrl + alt + t            terminal (default terminal)",
+            "  ctrl + alt + l            lock screen",
+            "  ctrl + alt + End          shut down",
+            "  ctrl + alt + Delete       log out",
+            "  ctrl + alt + arrows       workspaces",
+            "  alt + F2                  run dialog",
+            "  Print / shift + Print     screenshot full / area",
+            "  volume / mute / mic keys  Cinnamon's media keys", ""]
+    return "\n".join(out)
+
+
+bindings = [k[3] for k in KEYS]
+dups = {b for b in bindings if bindings.count(b) > 1}
+if dups:
+    sys.exit(f"duplicate bindings: {dups}")
+with open("etc/dconf/db/local.d/50-kiro-cinnamon-keybindings", "w", encoding="utf-8") as f:
+    f.write(keyfile())
+for path in ("usr/share/kiro-cinnamon-keybindings/keybindings.txt", "etc/skel/.config/cinnamon/keybindings.txt"):
+    with open(path, "w", encoding="utf-8") as f:
+        f.write(sheet())
+print(len(KEYS), "keys")

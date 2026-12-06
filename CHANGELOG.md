@@ -1,0 +1,23 @@
+# Changelog
+
+All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
+
+## 2026.12.06
+
+### What Changed
+- Initial package: the Kiro keys for Cinnamon (X11 and Wayland). 43 custom shortcuts from the ohmychadwm master set
+  where Cinnamon leaves the key free: terminal, file manager, browsers, editors, tweak tools, OBS, pavucontrol,
+  wallpaper keys, lock, logout menu, key sheet. Left to Cinnamon: super + e (home folder; the editor keeps
+  super + shift + n and super + F2), ctrl + alt + End (shut down; no btop key here) and ctrl + alt + l (lock).
+
+### Technical Details
+- Cinnamon custom shortcuts: `custom-list` (names) in `org.cinnamon.desktop.keybindings` plus relocatable
+  `custom-keybindings/<name>/` folders with `name`, `command` and `binding` (an array). Shipped as system dconf
+  defaults in `/etc/dconf/db/local.d/`; a user's own change wins. IDs `custom-kiro-NN`.
+- Lock runs `cinnamon-screensaver-command --lock`, as Cinnamon's own lock key.
+- Checked on a Belgian-layout test machine, X11 and Wayland: the AZERTY `a` key (super + ctrl + a) works without
+  help; Cinnamon sets the key map before it grabs (unlike MATE).
+
+### Files Modified
+- `etc/dconf/db/local.d/50-kiro-cinnamon-keybindings`, `etc/skel/.config/cinnamon/keybindings.txt`,
+  `usr/share/kiro-cinnamon-keybindings/keybindings.txt`, `generate-keys.py`, README.md, CLAUDE.md, scaffold

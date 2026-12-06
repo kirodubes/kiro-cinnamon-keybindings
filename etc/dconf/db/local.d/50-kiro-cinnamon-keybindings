@@ -1,0 +1,220 @@
+# kiro-cinnamon-keybindings: Kiro keys as Cinnamon custom shortcuts (system defaults).
+# Generated from one list with keybindings.txt; a shortcut the user changes in Keyboard settings
+# is stored in the user's own dconf and wins over these.
+[org/cinnamon/desktop/keybindings]
+custom-list=['custom-kiro-01', 'custom-kiro-02', 'custom-kiro-03', 'custom-kiro-04', 'custom-kiro-05', 'custom-kiro-06', 'custom-kiro-07', 'custom-kiro-08', 'custom-kiro-09', 'custom-kiro-10', 'custom-kiro-11', 'custom-kiro-12', 'custom-kiro-13', 'custom-kiro-14', 'custom-kiro-15', 'custom-kiro-16', 'custom-kiro-17', 'custom-kiro-18', 'custom-kiro-19', 'custom-kiro-20', 'custom-kiro-21', 'custom-kiro-22', 'custom-kiro-23', 'custom-kiro-24', 'custom-kiro-25', 'custom-kiro-26', 'custom-kiro-27', 'custom-kiro-28', 'custom-kiro-29', 'custom-kiro-30', 'custom-kiro-31', 'custom-kiro-32', 'custom-kiro-33', 'custom-kiro-34', 'custom-kiro-35', 'custom-kiro-36', 'custom-kiro-37', 'custom-kiro-38', 'custom-kiro-39', 'custom-kiro-40', 'custom-kiro-41', 'custom-kiro-42', 'custom-kiro-43']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-01]
+name='Kiro: Terminal'
+command='alacritty'
+binding=['<Super>Return']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-02]
+name='Kiro: Terminal'
+command='alacritty'
+binding=['<Super>t']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-03]
+name='Kiro: Terminal'
+command='alacritty'
+binding=['<Primary><Alt>Return']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-04]
+name='Kiro: File manager'
+command='thunar'
+binding=['<Super><Shift>Return']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-05]
+name='Kiro: File manager'
+command='thunar'
+binding=['<Super><Shift>f']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-06]
+name='Kiro: File manager'
+command='thunar'
+binding=['<Super>F8']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-07]
+name='Kiro: Browser (Vivaldi)'
+command='vivaldi-stable'
+binding=['<Super><Shift>b']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-08]
+name='Kiro: Editor (VS Code)'
+command='code'
+binding=['<Super><Shift>n']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-09]
+name='Kiro: Browser (Vivaldi)'
+command='vivaldi-stable'
+binding=['<Super>F1']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-10]
+name='Kiro: Editor (VS Code)'
+command='code'
+binding=['<Super>F2']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-11]
+name='Kiro: Spotify'
+command='spotify'
+binding=['<Super><Shift>m']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-12]
+name='Kiro: Spotify'
+command='spotify'
+binding=['<Super>F10']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-13]
+name='Kiro: Inkscape'
+command='inkscape'
+binding=['<Super>F3']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-14]
+name='Kiro: GIMP'
+command='gimp'
+binding=['<Super>F4']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-15]
+name='Kiro: Meld'
+command='meld'
+binding=['<Super>F5']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-16]
+name='Kiro: VLC'
+command='vlc'
+binding=['<Super>F6']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-17]
+name='Kiro: VirtualBox'
+command='virtualbox'
+binding=['<Super>F7']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-18]
+name='Kiro: Virt-manager'
+command='virt-manager'
+binding=['<Super>F9']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-19]
+name='Kiro: Vivaldi'
+command='vivaldi-stable'
+binding=['<Primary><Alt>v']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-20]
+name='Kiro: Firefox'
+command='firefox'
+binding=['<Primary><Alt>f']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-21]
+name='Kiro: Brave'
+command='brave --password-store=basic'
+binding=['<Primary><Alt>b']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-22]
+name='Kiro: Chromium'
+command='chromium -no-default-browser-check'
+binding=['<Primary><Alt>c']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-23]
+name='Kiro: Chromium'
+command='chromium -no-default-browser-check'
+binding=['<Primary><Alt>g']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-24]
+name='Kiro: Opera'
+command='opera'
+binding=['<Primary><Alt>o']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-25]
+name='Kiro: OBS Studio'
+command='obs'
+binding=['<Primary><Alt>d']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-26]
+name='Kiro: Task manager'
+command='xfce4-taskmanager'
+binding=['<Primary><Shift>Escape']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-27]
+name='Kiro: ArchLinux Tweak Tool'
+command='archlinux-tweak-tool'
+binding=['<Primary><Alt>e']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-28]
+name='Kiro: Alacritty Tweak Tool'
+command='alacritty-tweak-tool'
+binding=['<Primary><Alt>a']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-29]
+name='Kiro: Fish Tweak Tool'
+command='fish-tweak-tool'
+binding=['<Primary><Alt>s']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-30]
+name='Kiro: Fastfetch Tweak Tool'
+command='fastfetch-tweak-tool'
+binding=['<Primary><Alt>z']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-31]
+name='Kiro: Pamac'
+command='pamac-manager'
+binding=['<Primary><Alt>p']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-32]
+name='Kiro: Kiro ISO Builder'
+command='kiro-iso-builder'
+binding=['<Primary><Alt>i']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-33]
+name='Kiro: Mintstick (ISO writer)'
+command='mintstick -m iso'
+binding=['<Primary><Alt>m']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-34]
+name='Kiro: AI agent (claude)'
+command='alacritty -e claude'
+binding=['<Super><Primary><Shift>a']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-35]
+name='Kiro: Pavucontrol'
+command='pavucontrol'
+binding=['<Primary><Alt>u']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-36]
+name='Kiro: Pavucontrol'
+command='pavucontrol'
+binding=['<Super><Primary>a']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-37]
+name='Kiro: Variety next wallpaper'
+command='variety -n'
+binding=['<Super><Alt>n']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-38]
+name='Kiro: Variety previous wallpaper'
+command='variety -p'
+binding=['<Super><Alt>p']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-39]
+name='Kiro: Variety favorite wallpaper'
+command='variety -f'
+binding=['<Super><Alt>f']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-40]
+name='Kiro: Lock screen'
+command='cinnamon-screensaver-command --lock'
+binding=['<Super><Primary>l']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-41]
+name='Kiro: Logout menu'
+command='archlinux-logout'
+binding=['<Super>x']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-42]
+name='Kiro: Show keybindings'
+command='kiro-keybindings'
+binding=['<Super><Primary>s']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-43]
+name='Kiro: Show keybindings'
+command='kiro-keybindings'
+binding=['<Super>k']
