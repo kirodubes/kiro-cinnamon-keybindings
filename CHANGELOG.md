@@ -5,6 +5,8 @@ All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates 
 ## 2026.12.06
 
 ### What Changed
+- **alt + n / alt + p: next / previous wallpaper**, as on ohmychadwm, next to super + alt + n/p (Erik). alt + f and
+  alt + t stay free: they open the File and Tools menus in apps.
 - **super + q and super + shift + q close the window** (as on the Kiro tiling window managers); alt + F4 stays.
 - Initial package: the Kiro keys for Cinnamon (X11 and Wayland). 43 custom shortcuts from the ohmychadwm master set
   where Cinnamon leaves the key free: terminal, file manager, browsers, editors, tweak tools, OBS, pavucontrol,
