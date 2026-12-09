@@ -2,7 +2,7 @@
 # Generated from one list with keybindings.txt; a shortcut the user changes in Keyboard settings
 # is stored in the user's own dconf and wins over these.
 [org/cinnamon/desktop/keybindings]
-custom-list=['custom-kiro-01', 'custom-kiro-02', 'custom-kiro-03', 'custom-kiro-04', 'custom-kiro-05', 'custom-kiro-06', 'custom-kiro-07', 'custom-kiro-08', 'custom-kiro-09', 'custom-kiro-10', 'custom-kiro-11', 'custom-kiro-12', 'custom-kiro-13', 'custom-kiro-14', 'custom-kiro-15', 'custom-kiro-16', 'custom-kiro-17', 'custom-kiro-18', 'custom-kiro-19', 'custom-kiro-20', 'custom-kiro-21', 'custom-kiro-22', 'custom-kiro-23', 'custom-kiro-24', 'custom-kiro-25', 'custom-kiro-26', 'custom-kiro-27', 'custom-kiro-28', 'custom-kiro-29', 'custom-kiro-30', 'custom-kiro-31', 'custom-kiro-32', 'custom-kiro-33', 'custom-kiro-34', 'custom-kiro-35', 'custom-kiro-36', 'custom-kiro-37', 'custom-kiro-38', 'custom-kiro-39', 'custom-kiro-40', 'custom-kiro-41', 'custom-kiro-42', 'custom-kiro-43', 'custom-kiro-44', 'custom-kiro-45']
+custom-list=['custom-kiro-01', 'custom-kiro-02', 'custom-kiro-03', 'custom-kiro-04', 'custom-kiro-05', 'custom-kiro-06', 'custom-kiro-07', 'custom-kiro-08', 'custom-kiro-09', 'custom-kiro-10', 'custom-kiro-11', 'custom-kiro-12', 'custom-kiro-13', 'custom-kiro-14', 'custom-kiro-15', 'custom-kiro-16', 'custom-kiro-17', 'custom-kiro-18', 'custom-kiro-19', 'custom-kiro-20', 'custom-kiro-21', 'custom-kiro-22', 'custom-kiro-23', 'custom-kiro-24', 'custom-kiro-25', 'custom-kiro-26', 'custom-kiro-27', 'custom-kiro-28', 'custom-kiro-29', 'custom-kiro-30', 'custom-kiro-31', 'custom-kiro-32', 'custom-kiro-33', 'custom-kiro-34', 'custom-kiro-35', 'custom-kiro-36', 'custom-kiro-37', 'custom-kiro-38', 'custom-kiro-39', 'custom-kiro-40', 'custom-kiro-41', 'custom-kiro-42', 'custom-kiro-43', 'custom-kiro-44', 'custom-kiro-45', 'custom-kiro-46', 'custom-kiro-47']
 
 # close window: the desktop's own alt + F4 plus the Kiro super + q / super + shift + q
 [org/cinnamon/desktop/keybindings/wm]
@@ -214,21 +214,31 @@ command='variety -p'
 binding=['<Alt>p']
 
 [org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-42]
+name='Kiro: Variety favorite wallpaper'
+command='variety -f'
+binding=['<Alt>f']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-43]
+name='Kiro: Variety trash wallpaper'
+command='variety -t'
+binding=['<Alt>t']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-44]
 name='Kiro: Lock screen'
 command='cinnamon-screensaver-command --lock'
 binding=['<Super><Primary>l']
 
-[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-43]
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-45]
 name='Kiro: Logout menu'
 command='archlinux-logout'
 binding=['<Super>x']
 
-[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-44]
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-46]
 name='Kiro: Show keybindings'
 command='kiro-keybindings'
 binding=['<Super><Primary>s']
 
-[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-45]
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-47]
 name='Kiro: Show keybindings'
 command='kiro-keybindings'
 binding=['<Super>k']
