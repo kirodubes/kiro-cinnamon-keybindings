@@ -5,6 +5,7 @@ All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates 
 ## 2026.12.20
 
 ### What Changed
+- **Super+Ctrl+Shift+G opens Gaming Tweak Tool**, the same key as on every other Kiro desktop (custom-kiro-68, added at the end so user changes keep their numbers).
 - **ctrl + alt + h: KiroTux Cinnamon Premium** (Erik, as on XFCE): the app when it is installed, otherwise an offline
   page about it (`kiro-cinnamon-premium-key`, shipped by kiro-cinnamon). Added at the end of `KEYS`.
 - **Four keys from the XFCE edition** (Erik): `super + h` btop, `super + w` the default web browser,

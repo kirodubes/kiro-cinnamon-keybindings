@@ -2,7 +2,7 @@
 # Generated from one list with keybindings.txt; a shortcut the user changes in Keyboard settings
 # is stored in the user's own dconf and wins over these.
 [org/cinnamon/desktop/keybindings]
-custom-list=['custom-kiro-01', 'custom-kiro-02', 'custom-kiro-03', 'custom-kiro-04', 'custom-kiro-05', 'custom-kiro-06', 'custom-kiro-07', 'custom-kiro-08', 'custom-kiro-09', 'custom-kiro-10', 'custom-kiro-11', 'custom-kiro-12', 'custom-kiro-13', 'custom-kiro-14', 'custom-kiro-15', 'custom-kiro-16', 'custom-kiro-17', 'custom-kiro-18', 'custom-kiro-19', 'custom-kiro-20', 'custom-kiro-21', 'custom-kiro-22', 'custom-kiro-23', 'custom-kiro-24', 'custom-kiro-25', 'custom-kiro-26', 'custom-kiro-27', 'custom-kiro-28', 'custom-kiro-29', 'custom-kiro-30', 'custom-kiro-31', 'custom-kiro-32', 'custom-kiro-33', 'custom-kiro-34', 'custom-kiro-35', 'custom-kiro-36', 'custom-kiro-37', 'custom-kiro-38', 'custom-kiro-39', 'custom-kiro-40', 'custom-kiro-41', 'custom-kiro-42', 'custom-kiro-43', 'custom-kiro-44', 'custom-kiro-45', 'custom-kiro-46', 'custom-kiro-47', 'custom-kiro-48', 'custom-kiro-49', 'custom-kiro-50', 'custom-kiro-51', 'custom-kiro-52', 'custom-kiro-53', 'custom-kiro-54', 'custom-kiro-55', 'custom-kiro-56', 'custom-kiro-57', 'custom-kiro-58', 'custom-kiro-59', 'custom-kiro-60', 'custom-kiro-61', 'custom-kiro-62', 'custom-kiro-63', 'custom-kiro-64', 'custom-kiro-65', 'custom-kiro-66', 'custom-kiro-67']
+custom-list=['custom-kiro-01', 'custom-kiro-02', 'custom-kiro-03', 'custom-kiro-04', 'custom-kiro-05', 'custom-kiro-06', 'custom-kiro-07', 'custom-kiro-08', 'custom-kiro-09', 'custom-kiro-10', 'custom-kiro-11', 'custom-kiro-12', 'custom-kiro-13', 'custom-kiro-14', 'custom-kiro-15', 'custom-kiro-16', 'custom-kiro-17', 'custom-kiro-18', 'custom-kiro-19', 'custom-kiro-20', 'custom-kiro-21', 'custom-kiro-22', 'custom-kiro-23', 'custom-kiro-24', 'custom-kiro-25', 'custom-kiro-26', 'custom-kiro-27', 'custom-kiro-28', 'custom-kiro-29', 'custom-kiro-30', 'custom-kiro-31', 'custom-kiro-32', 'custom-kiro-33', 'custom-kiro-34', 'custom-kiro-35', 'custom-kiro-36', 'custom-kiro-37', 'custom-kiro-38', 'custom-kiro-39', 'custom-kiro-40', 'custom-kiro-41', 'custom-kiro-42', 'custom-kiro-43', 'custom-kiro-44', 'custom-kiro-45', 'custom-kiro-46', 'custom-kiro-47', 'custom-kiro-48', 'custom-kiro-49', 'custom-kiro-50', 'custom-kiro-51', 'custom-kiro-52', 'custom-kiro-53', 'custom-kiro-54', 'custom-kiro-55', 'custom-kiro-56', 'custom-kiro-57', 'custom-kiro-58', 'custom-kiro-59', 'custom-kiro-60', 'custom-kiro-61', 'custom-kiro-62', 'custom-kiro-63', 'custom-kiro-64', 'custom-kiro-65', 'custom-kiro-66', 'custom-kiro-67', 'custom-kiro-68']
 
 # close window: the desktop's own alt + F4 plus the Kiro super + q / super + shift + q
 [org/cinnamon/desktop/keybindings/wm]
@@ -342,3 +342,8 @@ binding=['<Primary><Alt>n']
 name='Kiro: KiroTux Cinnamon Premium'
 command='kiro-cinnamon-premium-key'
 binding=['<Primary><Alt>h']
+
+[org/cinnamon/desktop/keybindings/custom-keybindings/custom-kiro-68]
+name='Kiro: Gaming Tweak Tool'
+command='gaming-tweak-tool'
+binding=['<Super><Primary><Shift>g']

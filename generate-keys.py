@@ -80,6 +80,8 @@ KEYS = [
     # as on kiro-xfce (Erik, 2026-12-20): the KiroTux Cinnamon Premium app when installed, otherwise an offline page
     # about it (kiro-cinnamon-premium-key, from kiro-cinnamon); the app takes the key over from that command
     (1, "KiroTux Cinnamon Premium", "kiro-cinnamon-premium-key", "<Primary><Alt>h"),
+    # the same key on every Kiro desktop (Erik, 2026-12-20); opens Premium when installed
+    (1, "Gaming Tweak Tool", "gaming-tweak-tool", "<Super><Primary><Shift>g"),
 ]
 BASE = "/org/cinnamon/desktop/keybindings/custom-keybindings/"
 SECTIONS = {1: "1. Applications & Launchers", 6: "6. Multimedia & Hardware", 8: "8. System & Session"}
