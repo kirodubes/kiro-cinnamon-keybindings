@@ -10,9 +10,9 @@ KEYS = [
     (1, "Terminal", "alacritty", "<Super>Return"),
     (1, "Terminal", "alacritty", "<Super>t"),
     (1, "Terminal", "alacritty", "<Primary><Alt>Return"),
-    (1, "File manager", "thunar", "<Super><Shift>Return"),
-    (1, "File manager", "thunar", "<Super><Shift>f"),
-    (1, "File manager", "thunar", "<Super>F8"),
+    (1, "File manager", "nemo", "<Super><Shift>Return"),
+    (1, "File manager", "nemo", "<Super><Shift>f"),
+    (1, "File manager", "nemo", "<Super>F8"),
     (1, "Browser (Vivaldi)", "vivaldi-stable", "<Super><Shift>b"),
     (1, "Editor (VS Code)", "code", "<Super><Shift>n"),
     (1, "Browser (Vivaldi)", "vivaldi-stable", "<Super>F1"),
@@ -42,7 +42,7 @@ KEYS = [
     (1, "Mintstick (ISO writer)", "mintstick -m iso", "<Primary><Alt>m"),
     (1, "AI agent (claude)", "alacritty -e claude", "<Super><Primary><Shift>a"),
     (1, "Terminal", "alacritty", "<Super>KP_Enter"),
-    (1, "File manager", "thunar", "<Super><Shift>KP_Enter"),
+    (1, "File manager", "nemo", "<Super><Shift>KP_Enter"),
     (1, "Terminal", "alacritty", "F12"),
     (1, "Alacritty Tweak Tool", "alacritty-tweak-tool", "<Primary><Alt>q"),
     (1, "Fastfetch Tweak Tool", "fastfetch-tweak-tool", "<Primary><Alt>w"),
@@ -70,6 +70,13 @@ KEYS = [
     (8, "Logout menu", "archlinux-logout", "<Primary><Alt>k"),
     (8, "Show keybindings", "kiro-keybindings", "<Super><Primary>s"),
     (8, "Show keybindings", "kiro-keybindings", "<Super>k"),
+    # New keys go at the end: a shortcut's number (custom<N>) is its place in this list, and a user's own change
+    # is kept under that number, so inserting earlier would move their changes onto other shortcuts.
+    # as on kiro-xfce (Erik, 2026-12-20); the browser key opens the default browser (XFCE's exo-open is not here)
+    (1, "System monitor (btop)", "alacritty -e btop", "<Super>h"),
+    (1, "Web browser", 'sh -c "gtk-launch $(xdg-settings get default-web-browser)"', "<Super>w"),
+    (1, "App launcher (dmenu)", "dmenu_run", "<Super><Shift>d"),
+    (1, "Cinnamon settings", "cinnamon-settings", "<Primary><Alt>n"),
 ]
 BASE = "/org/cinnamon/desktop/keybindings/custom-keybindings/"
 SECTIONS = {1: "1. Applications & Launchers", 6: "6. Multimedia & Hardware", 8: "8. System & Session"}

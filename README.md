@@ -7,11 +7,11 @@ managers use (ohmychadwm is the master), added where Cinnamon leaves them free.
 
 | Path | What |
 |---|---|
-| `/etc/dconf/db/local.d/50-kiro-cinnamon-keybindings` | 43 Cinnamon custom shortcuts as system defaults, plus super + q / super + shift + q to close a window |
+| `/etc/dconf/db/local.d/50-kiro-cinnamon-keybindings` | 66 Cinnamon custom shortcuts as system defaults, plus super + q / super + shift + q to close a window |
 | `/etc/skel/.config/cinnamon/keybindings.txt` | the key sheet for new users |
 | `/usr/share/kiro-cinnamon-keybindings/keybindings.txt` | the same sheet, for users who already exist |
 
-Highlights: `super + Return` terminal, `super + q` close window, `super + shift + f` file manager, `ctrl + alt + v/f/b/c/o` browsers,
+Highlights: `super + Return` terminal, `super + q` close window, `super + shift + f` file manager (Nemo), `super + w` browser, `super + h` btop, `ctrl + alt + v/f/b/c/o` browsers,
 `ctrl + alt + e` ArchLinux Tweak Tool, `alt + n` / `super + alt + n` next wallpaper, `super + ctrl + l` lock, `super + x` logout
 menu, `super + ctrl + s` / `super + k` the key sheet. The full list is in
 [keybindings.txt](usr/share/kiro-cinnamon-keybindings/keybindings.txt).

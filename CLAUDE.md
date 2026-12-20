@@ -11,6 +11,9 @@ description: [README.md](./README.md). Sibling of kiro-budgie-, kiro-mate- and k
 - **Edit `generate-keys.py`, never the generated files**; then `ruff check generate-keys.py`.
 - **Only keys Cinnamon leaves free.** ctrl + alt + End is Cinnamon's **shut down**: never bind it. super + e (home),
   ctrl + alt + l (lock), super + l/s/d/p/o/space, super + arrows are Cinnamon's too.
+- **New keys go at the end of `KEYS`**: a shortcut's dconf name (custom-kiro-<N>) is its place in the list and a
+  user's own change is stored under it; inserting earlier moves those changes onto other shortcuts.
+- Only call apps the Cinnamon editions ship: Thunar is XFCE-only (the file-manager keys called it until 2026-12-20).
 - No AZERTY helper needed (tested): unlike MATE, Cinnamon's key map is right before it grabs.
 
 ## Build

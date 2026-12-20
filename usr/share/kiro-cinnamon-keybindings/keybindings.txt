@@ -49,6 +49,10 @@
   ctrl + alt + comma        Mintstick (ISO writer)
   super + shift + Escape    Kill a window (xkill)
   super + ctrl + Print      Screenshot (flameshot)
+  super + h                 System monitor (btop)
+  super + w                 Web browser
+  super + shift + d         App launcher (dmenu)
+  ctrl + alt + n            Cinnamon settings
 
 ── 2. Window Management ──────────────────────────────────────────────────────
   super + q                 close window

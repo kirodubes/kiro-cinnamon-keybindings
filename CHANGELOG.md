@@ -2,6 +2,24 @@
 
 All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.20
+
+### What Changed
+- **Four keys from the XFCE edition** (Erik): `super + h` btop, `super + w` the default web browser,
+  `super + shift + d` dmenu, `ctrl + alt + n` Cinnamon's settings.
+- **The file-manager keys open Nemo** (`super + shift + Return`, `super + shift + f`, `super + F8`,
+  `super + shift + KP_Enter`). They started Thunar, which is only in the XFCE edition, so on Cinnamon they did nothing.
+
+### Technical Details
+- The new keys are appended at the end of `KEYS` (custom-kiro-63..66): a shortcut's number is its place in the list
+  and a user's own change is stored under that number, so inserting earlier would move those changes.
+- The browser key runs `sh -c "gtk-launch $(xdg-settings get default-web-browser)"`: XFCE's `exo-open` isn't on
+  Cinnamon. dmenu needs the `dmenu` package (on the KiroTux Cinnamon ISO since today).
+- Checked with `dconf compile` on the generated `local.d` file.
+
+### Files Modified
+- `generate-keys.py`, `etc/dconf/db/local.d/50-kiro-cinnamon-keybindings`, both `keybindings.txt`
+
 ## 2026.12.09
 
 ### What Changed
