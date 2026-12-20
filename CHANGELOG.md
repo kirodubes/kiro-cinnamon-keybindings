@@ -5,6 +5,8 @@ All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates 
 ## 2026.12.20
 
 ### What Changed
+- **ctrl + alt + h: KiroTux Cinnamon Premium** (Erik, as on XFCE): the app when it is installed, otherwise an offline
+  page about it (`kiro-cinnamon-premium-key`, shipped by kiro-cinnamon). Added at the end of `KEYS`.
 - **Four keys from the XFCE edition** (Erik): `super + h` btop, `super + w` the default web browser,
   `super + shift + d` dmenu, `ctrl + alt + n` Cinnamon's settings.
 - **The file-manager keys open Nemo** (`super + shift + Return`, `super + shift + f`, `super + F8`,

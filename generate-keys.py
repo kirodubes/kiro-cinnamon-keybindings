@@ -77,6 +77,9 @@ KEYS = [
     (1, "Web browser", 'sh -c "gtk-launch $(xdg-settings get default-web-browser)"', "<Super>w"),
     (1, "App launcher (dmenu)", "dmenu_run", "<Super><Shift>d"),
     (1, "Cinnamon settings", "cinnamon-settings", "<Primary><Alt>n"),
+    # as on kiro-xfce (Erik, 2026-12-20): the KiroTux Cinnamon Premium app when installed, otherwise an offline page
+    # about it (kiro-cinnamon-premium-key, from kiro-cinnamon); the app takes the key over from that command
+    (1, "KiroTux Cinnamon Premium", "kiro-cinnamon-premium-key", "<Primary><Alt>h"),
 ]
 BASE = "/org/cinnamon/desktop/keybindings/custom-keybindings/"
 SECTIONS = {1: "1. Applications & Launchers", 6: "6. Multimedia & Hardware", 8: "8. System & Session"}

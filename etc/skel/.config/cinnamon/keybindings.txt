@@ -53,6 +53,7 @@
   super + w                 Web browser
   super + shift + d         App launcher (dmenu)
   ctrl + alt + n            Cinnamon settings
+  ctrl + alt + h            KiroTux Cinnamon Premium
 
 ── 2. Window Management ──────────────────────────────────────────────────────
   super + q                 close window
