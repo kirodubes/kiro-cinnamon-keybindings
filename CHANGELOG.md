@@ -16,8 +16,9 @@ All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates 
   reads the user's `custom-list`, appends the Kiro ids it has not offered before, writes the ids it has offered to
   `~/.local/state/kiro-cinnamon-keybindings/seen`. First run: every id up to the highest `custom-kiro-<N>` in the
   user's list counts as offered (a gap there is a key the user removed), and the sheet gets the lines of every key in
-  the list that it lacks. Sheet lines go at the end of section 1, before `── 2.`.
-- `generate-keys.py` also writes `usr/share/kiro-cinnamon-keybindings/keys.list` (id, tab, sheet line).
+  the list that it lacks. Each sheet line goes at the end of its own section (`keys.list` carries the section);
+  the first version always used section 1. The same script now ships in the Budgie, GNOME and MATE packages.
+- `generate-keys.py` also writes `usr/share/kiro-cinnamon-keybindings/keys.list` (id, section header, sheet line).
 - Tested on riker: a list ending at custom-kiro-66 + a user key gets 67 and 68 and both sheet lines; a second run
   changes nothing; a removed custom-kiro-68 is not added back.
 

@@ -10,6 +10,7 @@ description: [README.md](./README.md). Sibling of kiro-budgie-, kiro-mate- and k
   in Keyboard settings. `kiro-new-keys.py` (autostart, every login) adds keys new since the last login to that list
   and to `~/.config/cinnamon/keybindings.txt` (the overview app reads that copy first); state in
   `~/.local/state/kiro-cinnamon-keybindings/seen`. Its data, `keys.list`, comes from `generate-keys.py`.
+  The same code ships in the Budgie, GNOME and MATE packages; only the constants at the top differ.
 
 ## Do not change
 - **Edit `generate-keys.py`, never the generated files**; then `ruff check generate-keys.py`.
