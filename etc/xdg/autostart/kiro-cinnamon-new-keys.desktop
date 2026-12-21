@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kiro new Cinnamon keys
+Comment=Adds Kiro shortcuts that are new since the last login to your own key list
+Exec=python3 /usr/share/kiro-cinnamon-keybindings/kiro-new-keys.py
+OnlyShowIn=X-Cinnamon;
+NoDisplay=true
+X-GNOME-Autostart-Phase=Applications

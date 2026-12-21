@@ -151,4 +151,7 @@ with open("etc/dconf/db/local.d/50-kiro-cinnamon-keybindings", "w", encoding="ut
 for path in ("usr/share/kiro-cinnamon-keybindings/keybindings.txt", "etc/skel/.config/cinnamon/keybindings.txt"):
     with open(path, "w", encoding="utf-8") as f:
         f.write(sheet())
+# id -> sheet line, for kiro-new-keys.py (adds new keys to users who have their own key list)
+with open("usr/share/kiro-cinnamon-keybindings/keys.list", "w", encoding="utf-8") as f:
+    f.writelines(f"custom-kiro-{n:02d}\t  {human(bind):<26}{label}\n" for n, (_, label, _, bind) in enumerate(KEYS, 1))
 print(len(KEYS), "keys")

@@ -1,0 +1,68 @@
+custom-kiro-01	  super + Return            Terminal
+custom-kiro-02	  super + t                 Terminal
+custom-kiro-03	  ctrl + alt + Return       Terminal
+custom-kiro-04	  super + shift + Return    File manager
+custom-kiro-05	  super + shift + f         File manager
+custom-kiro-06	  super + F8                File manager
+custom-kiro-07	  super + shift + b         Browser (Vivaldi)
+custom-kiro-08	  super + shift + n         Editor (VS Code)
+custom-kiro-09	  super + F1                Browser (Vivaldi)
+custom-kiro-10	  super + F2                Editor (VS Code)
+custom-kiro-11	  super + shift + m         Spotify
+custom-kiro-12	  super + F10               Spotify
+custom-kiro-13	  super + F3                Inkscape
+custom-kiro-14	  super + F4                GIMP
+custom-kiro-15	  super + F5                Meld
+custom-kiro-16	  super + F6                VLC
+custom-kiro-17	  super + F7                VirtualBox
+custom-kiro-18	  super + F9                Virt-manager
+custom-kiro-19	  ctrl + alt + v            Vivaldi
+custom-kiro-20	  ctrl + alt + f            Firefox
+custom-kiro-21	  ctrl + alt + b            Brave
+custom-kiro-22	  ctrl + alt + c            Chromium
+custom-kiro-23	  ctrl + alt + g            Chromium
+custom-kiro-24	  ctrl + alt + o            Opera
+custom-kiro-25	  ctrl + alt + d            OBS Studio
+custom-kiro-26	  ctrl + shift + Escape     Task manager
+custom-kiro-27	  ctrl + alt + e            ArchLinux Tweak Tool
+custom-kiro-28	  ctrl + alt + a            Alacritty Tweak Tool
+custom-kiro-29	  ctrl + alt + s            Fish Tweak Tool
+custom-kiro-30	  ctrl + alt + z            Fastfetch Tweak Tool
+custom-kiro-31	  ctrl + alt + p            Pamac
+custom-kiro-32	  ctrl + alt + i            Kiro ISO Builder
+custom-kiro-33	  ctrl + alt + m            Mintstick (ISO writer)
+custom-kiro-34	  super + ctrl + shift + a  AI agent (claude)
+custom-kiro-35	  super + KP_Enter          Terminal
+custom-kiro-36	  super + shift + KP_Enter  File manager
+custom-kiro-37	  F12                       Terminal
+custom-kiro-38	  ctrl + alt + q            Alacritty Tweak Tool
+custom-kiro-39	  ctrl + alt + w            Fastfetch Tweak Tool
+custom-kiro-40	  ctrl + alt + comma        Mintstick (ISO writer)
+custom-kiro-41	  super + shift + Escape    Kill a window (xkill)
+custom-kiro-42	  super + ctrl + Print      Screenshot (flameshot)
+custom-kiro-43	  ctrl + alt + u            Pavucontrol
+custom-kiro-44	  super + ctrl + a          Pavucontrol
+custom-kiro-45	  super + alt + n           Variety next wallpaper
+custom-kiro-46	  super + alt + p           Variety previous wallpaper
+custom-kiro-47	  super + alt + f           Variety favorite wallpaper
+custom-kiro-48	  alt + n                   Variety next wallpaper
+custom-kiro-49	  alt + p                   Variety previous wallpaper
+custom-kiro-50	  alt + f                   Variety favorite wallpaper
+custom-kiro-51	  alt + t                   Variety trash wallpaper
+custom-kiro-52	  super + v                 Pavucontrol
+custom-kiro-53	  alt + Left                Variety previous wallpaper
+custom-kiro-54	  alt + Right               Variety next wallpaper
+custom-kiro-55	  alt + Up                  Variety pause / resume
+custom-kiro-56	  alt + Down                Variety resume
+custom-kiro-57	  super + ctrl + space      Variety wallpaper selector
+custom-kiro-58	  super + ctrl + l          Lock screen
+custom-kiro-59	  super + x                 Logout menu
+custom-kiro-60	  ctrl + alt + k            Logout menu
+custom-kiro-61	  super + ctrl + s          Show keybindings
+custom-kiro-62	  super + k                 Show keybindings
+custom-kiro-63	  super + h                 System monitor (btop)
+custom-kiro-64	  super + w                 Web browser
+custom-kiro-65	  super + shift + d         App launcher (dmenu)
+custom-kiro-66	  ctrl + alt + n            Cinnamon settings
+custom-kiro-67	  ctrl + alt + h            KiroTux Cinnamon Premium
+custom-kiro-68	  super + ctrl + shift + g  Gaming Tweak Tool

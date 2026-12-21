@@ -6,6 +6,10 @@ description: [README.md](./README.md). Sibling of kiro-budgie-, kiro-mate- and k
 ## How it works
 - `org.cinnamon.desktop.keybindings custom-list` (names) + `/org/cinnamon/desktop/keybindings/custom-keybindings/<name>/`
   (`name`, `command`, `binding` = array). System dconf defaults in `/etc/dconf/db/local.d/50-kiro-cinnamon-keybindings`.
+- **A user's own custom-list hides new keys**: Cinnamon writes the whole list to the user's dconf on the first change
+  in Keyboard settings. `kiro-new-keys.py` (autostart, every login) adds keys new since the last login to that list
+  and to `~/.config/cinnamon/keybindings.txt` (the overview app reads that copy first); state in
+  `~/.local/state/kiro-cinnamon-keybindings/seen`. Its data, `keys.list`, comes from `generate-keys.py`.
 
 ## Do not change
 - **Edit `generate-keys.py`, never the generated files**; then `ruff check generate-keys.py`.

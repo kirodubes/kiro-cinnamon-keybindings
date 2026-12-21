@@ -2,6 +2,30 @@
 
 All notable changes to **kiro-cinnamon-keybindings** are documented here. Dates are `YYYY.MM.DD`, newest first.
 
+## 2026.12.21
+
+### What Changed
+- **New keys now reach users who changed a shortcut.** Super+Ctrl+Shift+G (Gaming Tweak Tool) and ctrl + alt + h did
+  nothing on riker (Cinnamon): once a user changes one shortcut in Keyboard settings, Cinnamon keeps its own copy of
+  the key list, and that copy hides every key added later. The keybindings overview (Super+Ctrl+S) did not list them
+  either, because it reads the user's `~/.config/cinnamon/keybindings.txt`, copied from skel before those keys existed.
+  A login script now adds keys that are new since the last login to both. A Kiro key the user removed stays removed.
+
+### Technical Details
+- `kiro-new-keys.py`, started by `/etc/xdg/autostart/kiro-cinnamon-new-keys.desktop` (`OnlyShowIn=X-Cinnamon`):
+  reads the user's `custom-list`, appends the Kiro ids it has not offered before, writes the ids it has offered to
+  `~/.local/state/kiro-cinnamon-keybindings/seen`. First run: every id up to the highest `custom-kiro-<N>` in the
+  user's list counts as offered (a gap there is a key the user removed), and the sheet gets the lines of every key in
+  the list that it lacks. Sheet lines go at the end of section 1, before `── 2.`.
+- `generate-keys.py` also writes `usr/share/kiro-cinnamon-keybindings/keys.list` (id, tab, sheet line).
+- Tested on riker: a list ending at custom-kiro-66 + a user key gets 67 and 68 and both sheet lines; a second run
+  changes nothing; a removed custom-kiro-68 is not added back.
+
+### Files Modified
+- `generate-keys.py`, `README.md`, `CLAUDE.md`, `CHANGELOG.md`
+- New: `usr/share/kiro-cinnamon-keybindings/kiro-new-keys.py`, `usr/share/kiro-cinnamon-keybindings/keys.list`,
+  `etc/xdg/autostart/kiro-cinnamon-new-keys.desktop`
+
 ## 2026.12.20
 
 ### What Changed
